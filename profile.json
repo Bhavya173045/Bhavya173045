@@ -1,0 +1,20 @@
+
+{
+  "title": "BHAVYA NAYAK",
+  "handle": "Bhavya173045",
+  "tagline": "MADE FOR THE NIGHT",
+  "card_title": "MIDNIGHT.EXE",
+  "player": "PLAYER ONE",
+  "fields": [
+    ["ROLE", "SOFTWARE DEV"],
+    ["MOOD", "COLD MIDNIGHT"],
+    ["QUEST", "BUILDING INTELLIGENT SYSTEMS"]
+  ],
+  "stack": ["PY", "AI", "SQL", "JS"],
+  "status": "ONLINE",
+  "quest": "MAKING MY OWN WAY",
+  "footer": "THE NIGHT IS STILL YOUNG *",
+  "footer_hint": "THANKS FOR STOPPING BY! LET'S COLLABORATE!",
+  "theme": "emerald_dusk",
+  "character": "ghost"
+}

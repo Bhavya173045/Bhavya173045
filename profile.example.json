@@ -1,0 +1,20 @@
+
+{
+  "title": "DARK NIGHT",
+  "handle": "Bhavya173045",
+  "tagline": "AFTER HOURS",
+  "card_title": "MIDNIGHT.EXE",
+  "player": "PLAYER ONE",
+  "fields": [
+    ["NAME", "DARK NIGHT"],
+    ["CLASS", "SOFTWARE DEV"],
+    ["FOCUS", "AI & DATA"]
+  ],
+  "stack": ["PY", "AI", "SQL", "JS", "ML", "GIT"],
+  "status": "ONLINE",
+  "quest": "ALWAYS IN PROGRESS",
+  "footer": "THE NIGHT IS STILL YOUNG *",
+  "footer_hint": "THANKS FOR VISITING",
+  "theme": "emerald_dusk",
+  "character": "ghost"
+}
