@@ -42,7 +42,7 @@ I enjoy digital art and UI/UX design, creating experiences that are both functio
 
 ## 📫 Contact
 
-[Portfolio](https://bhavya.bhavya.workers.dev) · [LinkedIn](www.linkedin.com/in/bhavya-nayak-55600732a) · [Email](mailto:bhavyanayak685@gmail.com)
+[Portfolio](https://bhavya.bhavyanayak685.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/bhavya-nayak-55600732a) · [Email](mailto:bhavyanayak685@gmail.com)
 
 <div align="center">
 
