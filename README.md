@@ -10,10 +10,10 @@
 
 ## 👾 Projects
 
-### Medical Triage Pipeline
+### Medical Triage Pipeline [Documentation](https://github.com/Bhavya173045/MED_TRIAGE_PIPELINE)
 NLP based clinical decision support system for hospital intake risk assessment using clinical notes and patient vitals.
 
-### StegoGuard AI
+### StegoGuard AI [Documentation](https://github.com/Bhavya173045/StegoGuardAI)
 AI powered steganography detection system that analyzes images for hidden data using entropy, chi-square analysis, and cross-layer anomaly detection. Built with FastAPI and an interactive dashboard to identify potentially tampered files.
 
 ### Vayu — Portable Ventilator
