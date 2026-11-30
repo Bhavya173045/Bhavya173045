@@ -25,7 +25,7 @@ Real-time hand gesture recognition using OpenCV and MediaPipe, recognizing 25 AS
 ### AQI Prediction
 Machine learning model trained on historical air quality and meteorological data to predict air quality.
 
-### Mini Mario
+### Mini Mario [Documentation](https://github.com/Bhavya173045/Mini_Mario)
 A 2D platformer built with Godot and GDScript, featuring player movement, jumping, and collision mechanics.
 
 ##  Technical Skills
